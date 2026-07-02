@@ -1,0 +1,369 @@
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Cabeçalho ===== */
+.cabecalho {
+  background: linear-gradient(155deg, var(--ink) 0%, var(--ink-2) 100%);
+  padding: 2.25rem 1.5rem;
+  border-bottom: 4px solid var(--gold);
+}
+
+.cabecalho__conteudo {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.cabecalho__selo {
+  flex-shrink: 0;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  color: var(--gold-soft);
+  font-family: var(--fonte-display);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+}
+
+.cabecalho__legenda {
+  color: var(--gold-soft);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.35rem;
+}
+
+.cabecalho__titulo {
+  color: #fff;
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.cabecalho__subtitulo {
+  color: #c7cee3;
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+}
+
+/* ===== Conteúdo principal ===== */
+.conteudo {
+  flex: 1;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2.75rem 1.5rem 3.5rem;
+  width: 100%;
+}
+
+.secao {
+  margin-bottom: 3.25rem;
+}
+
+.secao__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 0.4rem;
+}
+
+.secao__titulo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.grade {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.grade--alunos {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.grade--cursos {
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+}
+
+/* ===== Card de Aluno (formato "canhoto" de matrícula) ===== */
+.aluno {
+  display: flex;
+  background: var(--card);
+  border-radius: 0.6rem;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(28, 43, 74, 0.08);
+  border: 1px solid var(--line);
+  border-left: 4px solid transparent;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.aluno:hover {
+  transform: translateY(-2px);
+}
+
+.aluno--selecionado {
+  border-left-color: var(--teal);
+}
+
+.aluno__canhoto {
+  flex-shrink: 0;
+  width: 6.5rem;
+  background: var(--gold-soft);
+  border-right: 2px dashed rgba(28, 43, 74, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.75rem 0.4rem;
+}
+
+.aluno__canhoto-legenda {
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.aluno__matricula {
+  font-family: var(--fonte-dado);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.aluno__corpo {
+  flex: 1;
+  padding: 1rem 1.1rem;
+  min-width: 0;
+}
+
+.aluno__nome {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.aluno__linha {
+  font-size: 0.87rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.3rem;
+  overflow-wrap: anywhere;
+}
+
+.aluno__rotulo {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.aluno__rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.aluno__contador {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  font-family: var(--fonte-dado);
+}
+
+/* ===== Card de Curso ===== */
+.curso {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  padding: 1.1rem 1.2rem;
+  box-shadow: 0 1px 2px rgba(28, 43, 74, 0.08);
+}
+
+.curso__turno {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-soft);
+  margin-bottom: 0.65rem;
+}
+
+.curso__turno--noturno {
+  background: #26324f;
+  color: #dfe4f2;
+}
+
+.curso__turno--integral {
+  background: var(--teal);
+  color: #eafff8;
+}
+
+.curso__turno--matutino {
+  background: var(--gold-soft);
+  color: var(--ink);
+}
+
+.curso__nome {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.curso__linha {
+  font-size: 0.87rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.3rem;
+}
+
+/* ===== Formulário ===== */
+.formulario {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  padding: 1.5rem;
+  max-width: 30rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 1px 2px rgba(28, 43, 74, 0.08);
+}
+
+.formulario__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.formulario__campo label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.formulario__campo input {
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  padding: 0.6rem 0.7rem;
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.formulario__campo input:focus {
+  border-color: var(--gold);
+  background: var(--card);
+}
+
+.formulario__acoes {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  margin-top: 0.25rem;
+}
+
+.formulario__mensagem {
+  font-size: 0.85rem;
+  color: var(--teal);
+  font-weight: 500;
+}
+
+/* ===== Botões ===== */
+.botao {
+  border: none;
+  border-radius: 0.4rem;
+  padding: 0.55rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.05s ease;
+}
+
+.botao:active {
+  transform: scale(0.98);
+}
+
+.botao--selecionar {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.botao--selecionar:hover {
+  background: var(--gold-soft);
+}
+
+.botao--ativo,
+.botao--ativo:hover {
+  background: var(--teal);
+  color: #eafff8;
+  border-color: var(--teal);
+}
+
+.botao--primario {
+  background: var(--ink);
+  color: #fff;
+}
+
+.botao--primario:hover {
+  background: var(--ink-2);
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+  background: var(--ink);
+  border-top: 4px solid var(--gold);
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+}
+
+.rodape p {
+  color: #c7cee3;
+  font-size: 0.82rem;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 560px) {
+  .cabecalho__conteudo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .aluno {
+    flex-direction: column;
+  }
+
+  .aluno__canhoto {
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.5rem;
+    border-right: none;
+    border-bottom: 2px dashed rgba(28, 43, 74, 0.25);
+    padding: 0.6rem;
+  }
+
+  .aluno__canhoto-legenda {
+    margin-bottom: 0;
+  }
+}

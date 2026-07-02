@@ -1,0 +1,81 @@
+/* Tokens de design do Sistema Acadêmico
+   Paleta inspirada em papelaria acadêmica: tinta azul institucional,
+   dourado de selo/carimbo e um verde-petróleo para estados "selecionado". */
+:root {
+  --ink: #1c2b4a;
+  --ink-2: #2a3d66;
+  --ink-soft: #5b6788;
+  --gold: #b8862e;
+  --gold-deep: #8a6420;
+  --gold-soft: #e7d3a8;
+  --teal: #2e6b5e;
+  --paper: #eef0f5;
+  --card: #ffffff;
+  --line: #dbdfe8;
+  --danger: #a23b28;
+
+  --fonte-display: 'Fraunces', Georgia, serif;
+  --fonte-corpo: 'IBM Plex Sans', system-ui, sans-serif;
+  --fonte-dado: 'IBM Plex Mono', 'Courier New', monospace;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--fonte-corpo);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-display);
+  margin: 0;
+  color: var(--ink);
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: var(--fonte-corpo);
+}
+
+input {
+  font-family: var(--fonte-corpo);
+}
+
+/* Foco visível para navegação por teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
